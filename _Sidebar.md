@@ -1,7 +1,7 @@
 ### Funcionalidades
 * [Usuarios](Usuarios)
-* Tareas
-* Compartir
-* Tareas-Compartir
-* Otras 
+* [Tareas](Tareas)
+* [Compartir](Compartir)
+* [Tareas-Compartir](Tareas-Compartir)
+* [Otras](Otras)
 * [Volver](Home)
