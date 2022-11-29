@@ -41,7 +41,6 @@ Además podemos organizar según los siguientes filtros:
   - Tareas acabadas
   - Tareas en  curso
   - Tareas por terminar 
-U ordenarlas según las siguientes características: 
   - Fecha de comienzo
   - Fecha de finalización
   - Fecha en la que se añadió 
