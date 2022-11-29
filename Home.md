@@ -10,4 +10,10 @@ Bienvenidos a la Wiki de Organiza-te
 | Diego Garda P.          |dgp1008@alu.ubu.es    |
 --------------------------------------------------
  
-### Bloques 
+### Bloques de funcionalidades
+* [Usuarios](Usuarios)
+* [Tareas](Tareas)
+* [Compartir](Compartir)
+* [Tareas-Compartir](Tareas-Compartir)
+* [Otras](Otras)
+* [Volver](Home)
