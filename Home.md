@@ -16,4 +16,4 @@ Bienvenidos a la Wiki de Organiza-te
 * [Compartir](Compartir)
 * [Tareas-Compartir](Tareas-Compartir)
 * [Otras](Otras)
-* [Volver](Home)
+
