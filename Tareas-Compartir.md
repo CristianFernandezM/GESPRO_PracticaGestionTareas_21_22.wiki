@@ -19,18 +19,11 @@ Para ello es necesario conocer el usuario de las personas con las que quieres co
 <h3 id="Dividir el trabajo entre el equipo">2 - Dividir el trabajo entre el equipo </h3>
 
 Funcionalidad de dividir el trabajo entre el equipo. 
-Para ello 6 
+Para ello se tiene que tener en cuenta entre cuantos se tiene que dividir la tareas, saber todos los usuarios de los compañeros con los que se quiere compartir la tarea.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-<h3 id="crear-usuario">3 - Crear usuario 👤 </h3>
-Opción que permite  crear un usuario dentro de la aplicación. 
-
-Para ello harán falta varios datos: 
-  - Nombre de usuario
-  - Correo electrónico
-  - Contraseña
-
-Esta información se guarda en la base de datos del sistema, permitiendo el inicio de sesión de loso usuarios en la aplicación más adelante. 
+<h3 id="Calendario compartido/Calendario personal">3 - Calendario compartido/Calendario personal </h3>
+Funcionalidad da tener dos calendarios, uno personal y 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 <h3 id="lista-de-amigos">4 - Lista de amigos 👨‍👦‍👦 </h3>
