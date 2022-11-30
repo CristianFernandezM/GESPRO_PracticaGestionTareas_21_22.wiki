@@ -10,7 +10,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
-<h3 id="log-in">1 - Crear tareas comunes👤 </h3>
+<h3 id="log-in">1 - Crear tareas comunes  </h3>
 Esta función es similar a la de crear tareas con la diferencia que cuando crea una tarea te da al opción de crearla con otros usuarios. 
 Para ello es necesario  
 
