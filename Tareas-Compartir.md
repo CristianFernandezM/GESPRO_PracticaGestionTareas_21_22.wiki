@@ -29,6 +29,7 @@ Si las tareas tienen duración de más de un día, en ese caso aparecerá todos 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 <h3 id="Marcar tarea hecha">4 - Marcar tarea hecha </h3>
+Funcionalidad de poder marcar que una tarea ya ha finalizado.
 
  
 
