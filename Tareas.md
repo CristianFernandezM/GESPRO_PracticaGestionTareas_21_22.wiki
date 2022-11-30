@@ -75,7 +75,8 @@ Una función importante de la aplicación es la de relacionar tareas, a partir d
 
 Muchas son las posibilidades que nos permite la función de relación de tareas.
 
----------------------------------------------------------------------------------------------------------------------------------------------------------<h3 id="crear-el-calendario">7 - Crear el calendario 📆  </h3>
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+<h3 id="crear-el-calendario">7 - Crear el calendario 📆  </h3>
 Del mismo modo que podemos crear un horario, podemos crear también un calendario anual en el que se incluyen todos los meses del año, aunque podemos elegir si queremos ignorar algún mes en específico por alguna razón. 
 
 El calendario está estrechamente relacionado con el horario de las tareas, pues se pueden incluir los horarios que hemos desarrollado en esta función anterior en el calendario, para asi tener toda la información en conjunto.
