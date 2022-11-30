@@ -32,15 +32,23 @@ Esta tarea consiste en crear una opción premium de la aplicación que permita a
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 <h3 id="Crear bases de datos">3 - Crear bases de datos 💾  </h3>
+La app deja funciones "expertas" para usuarios más avanzados. 
+Como pueden usar diferentes opciones de la app como puede ser crear una base de datos en la que quede reflejado los diferentes proyectos que han ido haciendo, dentro de ellos las tareas con las notas que cada usuario haya podido añadir.
+
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 <h3 id="Crear compatibilidad con otros sistema">4 - Crear compatibilidad con otros sistemas 🤝   </h3>
+Este sistema debería de tener usabilidad para poder ser compatible ya que quizás hay aplicaciones más enfocadas en alguna de todas las funciones de las que disponen nuestra app. Debería de ser compatible para que el usuario tenga una opción fácil de compaginar ambas aplicaciones.
+
+Como puede ser que ambas aplicaciones estén en línea y las actualizaciones que se haga en una quede reflejado en la otra aplicación.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 <h3 id="Pagar si no quieren anuncios">5 - Pagar si no quieren anuncios 🤑  </h3>
+En muchas aplicaciones existe esta posibilidad, ya que hay muchas que al ser gratis al descargar es la forma que tienen los desarrolladores de recibir un recompensa. Es una forma de dar al usuario elegir entre verlos anuncios que el no tendrá que pagar pero al desarrollador obtendrá un beneficio económico o pagar directamente  para no tener que esperar los anuncios y  aportar económicamente  al desarrollador.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 <h3 id="Diseñar app">6 - Diseñar app ✋  </h3>
+Una tarea muy importante sería diseñar la aplicación 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 <h3 id="Patrocinadores de la app">7 - Patrocinadores de la app 🏷️  </h3>
