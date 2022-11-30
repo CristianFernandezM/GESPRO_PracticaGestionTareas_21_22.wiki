@@ -11,11 +11,12 @@
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 <h3 id="log-in">1 - Crear tareas comunes👤 </h3>
-Esta función es similar a la de crear tareas con la diferencia que cuando crea una tarea te da al opción de crearla con otros usuarios. Para ello es necesario  
-Para ello es necesario un nombre de usuario único y una contraseña que deben haber sido registrados con anterioridad y que se encuentren almacenados en la base de datos del sistema. Si cuando el usuario introduce un nombre que no ha sido registrado, aparece la opción de registrarse con un nombre de usuario y una contraseña. 
+Esta función es similar a la de crear tareas con la diferencia que cuando crea una tarea te da al opción de crearla con otros usuarios. 
+Para ello es necesario  
+
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-<h3 id="log-out">2 - Log out 📤 </h3>
+<h3 id="Calendario compartido/Calendario personal">2 - Calendario compartido/Calendario personal📤 </h3>
 
 Funcionalidad de cerrar la sesión de un usuario. 
  
