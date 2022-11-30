@@ -5,7 +5,7 @@
 
 [3 - Calendario compartido/Calendario personal](#Calendario-compartido/Calendario-personal)
 
-[4 - Marcar tarea hecha](#Marcar tarea hecha)
+[4 - Marcar tarea hecha](#Marcar tarea hecha) )
 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
