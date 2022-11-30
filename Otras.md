@@ -48,7 +48,7 @@ En muchas aplicaciones existe esta posibilidad, ya que hay muchas que al ser gra
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 <h3 id="Diseñar app">6 - Diseñar app ✋  </h3>
-Una tarea muy importante sería diseñar la aplicación 
+Una tarea muy importante sería diseñar la aplicación ya que el diseño de la aplicación es importante para ser más o menos atratactiva 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 <h3 id="Patrocinadores de la app">7 - Patrocinadores de la app 🏷️  </h3>
