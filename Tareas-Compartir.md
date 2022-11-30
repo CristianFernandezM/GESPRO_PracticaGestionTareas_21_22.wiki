@@ -30,7 +30,7 @@ Si las tareas tienen duración de más de un día, en ese caso aparecerá todos 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 <h3 id="Marcar tarea hecha">4 - Marcar tarea hecha </h3>
 Funcionalidad de poder marcar que una tarea ya ha finalizado.
-
+Para ello lo único que se requiere es que el usuario marque como realizada la tarea, en consecuencia aparecerá en otro color la tarea en el calendario. Así el usuario con solo ver el calendario sabrá cuales son las tareas que ya están finalizadas
  
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
