@@ -20,7 +20,7 @@
 
 [9 - Priorizar tareas](#priorizar-tareas)
 
-
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 <h3 id="crear-tarea">1 - Crear tarea 📄 </h3>
 
 Funcionalidad que permite al usuario crear una tarea en nuestro horario y calendario. 
