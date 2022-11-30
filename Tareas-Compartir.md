@@ -25,8 +25,11 @@ Para ello se tiene que tener en cuenta entre cuantos se tiene que dividir la tar
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 <h3 id="Calendario compartido/Calendario personal">3 - Calendario compartido/Calendario personal 📆 </h3>
 La funcionalidad da tener dos calendarios, uno personal y otro que puede ser compartido tanto con amigos como con compañeros de trabajo.
+
 Para ello es necesario tener el calendario donde se pueden agregar tareas o notificaciones.
+
 Se necesita conocer el usuario con los que quieras compartir el calendario. Para poder compartir alguna actividad los otros usuarios deberán de aceptar que están de acuerdo en tener esa tarea compartida en su calendario. A parte de tareas también pueden compartir avisos o recuerdos y programarlos para cierto día.
+
 Si las tareas tienen duración de más de un día, en ese caso aparecerá todos los días en los que la actividad tiene duración, en caso de que la tarea se cancele se borrará automáticamente del calendario, pero si se marca como hecha solo cambiará su color.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
