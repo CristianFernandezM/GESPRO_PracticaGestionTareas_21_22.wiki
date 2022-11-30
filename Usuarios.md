@@ -1,7 +1,19 @@
 ## Usuarios
 
 ### Contenidos
+[1 - Log in](#log-in)
+
+[2 - Log out](#log-out)
+
+[3 - Crear usuario](#crear-usuario)
+
+[4 - Lista de amigos](#lista-de-amigos)
+
+[5 - Chat de grupos](#chat-de-grupos)
+
 [6 - Invitar a amigos](#invitar-a-amigos)
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 <h3 id="log-in">1 - Log in 👤 </h3>
 Esta es la función de inicio de sesión de un usuario. 
@@ -9,14 +21,14 @@ Esta es la función de inicio de sesión de un usuario.
 Para ello es necesario un nombre de usuario único y una contraseña que deben haber sido registrados con anterioridad y que se encuentren almacenados en la base de datos del sistema. Si cuando el usuario introduce un nombre que no ha sido registrado, aparece la opción de registrarse con un nombre de usuario y una contraseña. 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-<h3 id="log-out>2 - Log out 📤 </h3>
+<h3 id="log-out">2 - Log out 📤 </h3>
 
 Funcionalidad de cerrar la sesión de un usuario. 
  
 Permite cerrar la sesión de un usuario que está iniciada. Las sesiones se dejan iniciadas en la aplicación a no ser que estos la cierren manualmente con esta herramienta. Una vez cerrada la sesión deben volver a iniciarla cuando entren nuevamente en la app. 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-<h3 id=crear-usuario>3 - Crear usuario 👤 </h3>
+<h3 id="crear-usuario">3 - Crear usuario 👤 </h3>
 Opción que permite  crear un usuario dentro de la aplicación. 
 
 Para ello harán falta varios datos: 
