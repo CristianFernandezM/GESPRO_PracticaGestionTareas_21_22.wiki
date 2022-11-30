@@ -40,7 +40,7 @@ _Publicar calendario_ permite a los usuarios hacer públicos sus calendarios par
 Se pueden limitar los calendarios exclusivamente a los amigos, o se pueden ocultar a personas en específico. 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-### 6 - **Foro de dudas**  📑 :
+### 6 - **Foro de dudas** ❓ :
 El foro de dudas es una ventana en la que todos los usuarios pueden preguntar cualquier duda sobre cualquier tema y cualquier usuario puede responder a dichas preguntas. Es un centro de comunicación entre los usuarios de la plataforma. 
 Se pueden valorar las preguntas y respuestas de los usuarios. 
 
