@@ -1,11 +1,11 @@
 ### Tareas-Compartir 
-[1 - Crear tareas comunes](#Crear-tareas-comunes)
+[1 - Crear tareas comunes 🧑‍💼 ](#Crear-tareas-comunes)
 
-[2 - Dividir el trabajo entre el equipo](#Dividir-el-trabajo-entre-el-equipo)
+[2 - Dividir el trabajo entre el equipo 👥 ](#Dividir-el-trabajo-entre-el-equipo)
 
-[3 - Calendario compartido/Calendario personal](#Calendario-compartido/Calendario-personal)
+[3 - Calendario compartido/Calendario personal 📆 ](#Calendario-compartido/Calendario-personal)
 
-[4 - Marcar tarea hecha](#Marcar-tarea-hecha) 
+[4 - Marcar tarea hecha 📅 ](#Marcar-tarea-hecha) 
 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
