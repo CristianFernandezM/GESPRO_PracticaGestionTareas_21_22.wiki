@@ -1,12 +1,4 @@
-### Otras
-* Ayuda al usuario -->
-*  -->
-* Crear bases de datos -->
-* Crear compatibilidad con otros sistemas -->
-* Pagar si no quieren anuncios -->
-* Diseñar app -->
-* Patrocinadores de la app -->
-* Ver presupuesto --> 
+
 ## Otras 
 
 ### Otras
@@ -17,11 +9,15 @@
 
 [3 - Crear bases de datos](#Crear-bases-de-datos)
 
-[4 - Grupos de tareas](#grupos-de-tareas)
+[4 - Crear compatibilidad con otros sistema](#Crear-compatibilidad-con-otros-sistema)
 
-[5 - Publicar calendario](#publicar-calendario)
+[5 - Pagar si no quieren anuncios](#Pagar-si-no-quieren-anuncios)
 
-[6 - Foro de dudas](#foro-de-dudas)
+[6 - Diseñar app](#Diseñar-app)
+
+[7 - Patrocinadores de la app ](#Patrocinadores-de-la-app )
+
+[8 -  Ver presupuesto](#Ver-presupuesto)
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 <h3 id="crear-grupo-de-trabajo">1 - Crear grupo de trabajo 👥 </h3>
