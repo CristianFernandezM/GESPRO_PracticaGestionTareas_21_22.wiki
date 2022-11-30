@@ -12,15 +12,14 @@
 
 <h3 id="log-in">1 - Crear tareas comunes  </h3>
 Esta función es similar a la de crear tareas con la diferencia que cuando crea una tarea te da al opción de crearla con otros usuarios. 
-Para ello es necesario  
+Para ello es necesario conocer el usuario de las personas con las que quieres compartir tareas, las cuales se les puede añadir fecha de inicio y fecha final.
 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-<h3 id="Calendario compartido/Calendario personal">2 - Calendario compartido/Calendario personal📤 </h3>
+<h3 id="Dividir el trabajo entre el equipo">2 - Dividir el trabajo entre el equipo </h3>
 
-Funcionalidad de cerrar la sesión de un usuario. 
- 
-Permite cerrar la sesión de un usuario que está iniciada. Las sesiones se dejan iniciadas en la aplicación a no ser que estos la cierren manualmente con esta herramienta. Una vez cerrada la sesión deben volver a iniciarla cuando entren nuevamente en la app. 
+Funcionalidad de dividir el trabajo entre el equipo. 
+Para ello 6 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 <h3 id="crear-usuario">3 - Crear usuario 👤 </h3>
