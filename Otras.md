@@ -23,10 +23,10 @@
 <h3 id="Ayuda al usuario">1 - Ayuda al usuario 🆘  </h3>
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-<h3 id="Diseñar la interfaz/ Personalización">1 - Diseñar la interfaz/ Personalización 🎨 </h3>
+<h3 id="Diseñar la interfaz/ Personalización">2 - Diseñar la interfaz/ Personalización 🎨 </h3>
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-<h3 id="Crear bases de datos">1 - Crear bases de datos 💾  </h3>
+<h3 id="Crear bases de datos">3 - Crear bases de datos 💾  </h3>
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 <h3 id="Crear compatibilidad con otros sistema">1 - Crear compatibilidad con otros sistemas 🤝   </h3>
