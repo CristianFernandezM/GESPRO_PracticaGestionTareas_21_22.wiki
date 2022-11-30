@@ -54,6 +54,7 @@ Una tarea muy importante sería diseñar la aplicación ya que el diseño de la 
 <h3 id="Patrocinadores de la app">7 - Patrocinadores de la app 🏷️  </h3>
 Los patrocinadores son por los que metes publicidad en la app asi poder aumentar el presupuesto y poder hacer una aplicación mejor.
 Ya que hay muchos recursos que se consiguen con dinero, por ejemplo si quieres contratar algún servicio.
+ 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 <h3 id="Ver presupuesto">8 - Ver presupuesto 💸  </h3>
 De las tres cosas que se tienen que tener en cuenta a la hora de poner en marcha un buen proyecto una es el presupuesto ya que es algo que tiende a ser algo que limita en muchos proyectos. Para disponer de un buen presupuesto hay que tener en cuenta buscar distintos patrocinadores y cuantos más socios tenga un proyecto más dinero podrán aportar , aunque luego hay que dividir el beneficio.
