@@ -21,9 +21,14 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 <h3 id="Ayuda al usuario">1 - Ayuda al usuario 🆘  </h3>
+Esta tarea consistiría en crear una ayuda al usuario que consistiría en 3 partes:
+Un primer tutorial de como utilizar las funcionalidades básicas de la aplicación.
+Un chat en línea en el que se puedan preguntar dudas y pedir ayuda.
+Un FAQ, con las preguntas más frecuentes.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 <h3 id="Diseñar la interfaz/ Personalización">2 - Diseñar la interfaz/ Personalización 🎨 </h3>
+Esta tarea consiste en crear una opción premium de la aplicación que permita a los usuarios pagar una subscripción mensual para poder eliminar los anuncios que aparecen en la interfaz.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 <h3 id="Crear bases de datos">3 - Crear bases de datos 💾  </h3>
