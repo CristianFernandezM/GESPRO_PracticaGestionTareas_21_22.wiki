@@ -48,12 +48,13 @@ En muchas aplicaciones existe esta posibilidad, ya que hay muchas que al ser gra
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 <h3 id="Diseñar app">6 - Diseñar app ✋  </h3>
-Una tarea muy importante sería diseñar la aplicación ya que el diseño de la aplicación es importante para ser más o menos atratactiva 
+Una tarea muy importante sería diseñar la aplicación ya que el diseño de la aplicación es importante para ser más o menos atractiva para que se la descarguen los usuarios. Además deberá de tener una coherencia entre las distintas páginas que compone la aplicación.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 <h3 id="Patrocinadores de la app">7 - Patrocinadores de la app 🏷️  </h3>
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 <h3 id="Ver presupuesto">8 - Ver presupuesto 💸  </h3>
+De las tres cosas que se tienen que tener en cuenta a la hora de poner en marcha un buen proyecto una es el presupuesto ya que es algo que tiende a ser algo que limita en muchos proyectos. 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
